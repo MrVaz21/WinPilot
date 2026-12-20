@@ -2,3 +2,6 @@
 .venv
 .idea
 certs
+__pycache__/
+*.pyc
+screenshot.png
